@@ -33,9 +33,8 @@ sua máquina:
 
 1. Clone este repositório:
    ```bash
-   git clone https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO.git
-             https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO.git
-
+   git clone https://github.com/Poweur/Trilha-Java-Basico.git
+             
 Instituição: DIO (Digital Innovation One)
 
 Trilha: Trilha Java Básico
